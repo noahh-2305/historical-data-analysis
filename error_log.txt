@@ -1,0 +1,8 @@
+An error occurred:
+Traceback (most recent call last):
+  File "C:\pythontest\HistoricalDatabaseRunningFile.py", line 581, in <module>
+    main()
+  File "C:\pythontest\HistoricalDatabaseRunningFile.py", line 501, in main
+    loaded_data = dataset_formatter(input_data,row_order)
+                                    ^^^^^^^^^^
+NameError: name 'input_data' is not defined
